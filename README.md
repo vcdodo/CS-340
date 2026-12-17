@@ -1,6 +1,6 @@
 # Project Reflection
 
-##Writing Maintainable, Readable, and Adaptable Programs
+## Writing Maintainable, Readable, and Adaptable Programs
 
 In order to develop programs that are easy to maintain, read, and update, it is essential to follow good programming practices such as modular design, naming conventions, code comments, and reusable functions. A fundamental principle of modular programming is dividing a program into distinct, self-contained modules that perform specific tasks. This makes programs simpler to comprehend, debug, and change since only the relevant section needs modification without impacting other parts of the program.Python enables modular programming through the ability to store code in separate files and then import them into your application (Python Software Foundation, n.d.). 
 
@@ -12,7 +12,7 @@ Finally, the ability to reuse the module reduced duplication and simplified debu
 
 Ultimately, working with a reusable CRUD module showed me the value of writing code with scalability and maintainability in mind. Instead of creating every application from the ground up, modular programming enables us to leverage existing codebases to create better-organized, easier-to-maintain, and more scalable programs.
 
-##Approaching Problems as a Computer Scientist
+## Approaching Problems as a Computer Scientist
 
 I think about what the user wants, what they want to achieve, how to split the problem into pieces, and then think about how to piece it all together before I start coding. The point is not to just code an answer, but to first think about the problem and how best to solve it, what technologies would be most suitable, and how to implement a solution in a way that will create a well-functioning and manageable app for the client. 
 
@@ -21,7 +21,7 @@ My process started when I was given the Grazioso Salvare project, which asked me
 One notable difference between this project and the other projects I’ve done in the past was that I had to base my solution on a client’s business goals. With other programming projects, I typically coded an algorithm or function, learned a new concept, or made an app to demonstrate a technical skill. The project at Grazioso Salvare helped me think about what the end user would need from the application and how the data could help the organization make better decisions. Rather than just pulling information out of the database, I had to decide what information to filter, sort, and show on the dashboard. This meant I had to pay closer attention to requirements analysis, integration, and user experience. The Dash callbacks were essential since they let the dashboard react to user input and display new information (Plotly, n.d.). In future projects, I would follow a similar requirements-based and modular approach to building databases for different clients. I would start by identifying what the client wants to achieve, figuring out what information needs to be saved, and how the users will access and use that data. Then, I would design a suitable database schema, link related pieces of data together, and create reusable code to interact with the database. As MongoDB (n.d.) states, the database should be structured based on how the application will use the data in order to maximize efficiency and flexibility. Furthermore, I would add additional testing, documentation, data validation, and security measures to my workflow. I would also check in with the client more often so we could address any changing requirements. These practices would help me catch problems early, minimize rework, and build applications that can scale with future needs.
 
 
-##What computer scientists do and why it matters
+## What computer scientists do and why it matters
 
 Overall, the Grazioso Salvare project reinforced my understanding that computer science involves more than writing functional code; it requires applying technical knowledge to solve practical problems. By combining requirements analysis, database design, modular programming, and user-centered development, I was able to create an application that addressed a specific organizational need. Moving forward, I will apply these principles to develop software solutions that are reliable, adaptable, and useful to the people who depend on them.
 
@@ -32,7 +32,7 @@ Computer scientists end up doing more than just writing code in most cases. They
 The reusable Python part I created makes updates simpler if the needs shift later on. That part is easy to miss at first but it keeps things from getting stuck. Some people might see the dashboard as just a nice extra while others focus on the database side. The whole thing left me wondering if there are other angles that could help even more but I did not explore those here.
 
 
-##References
+## References
 
 MongoDB. (n.d.). CRUD operations: PyMongo driver. MongoDB Documentation. 
 [https://www.mongodb.com/docs/languages/python/pymongo-driver/current/crud/]
