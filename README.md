@@ -34,18 +34,18 @@ The reusable Python part I created makes updates simpler if the needs shift late
 
 ## References
 
-MongoDB. (n.d.). CRUD operations: PyMongo driver. MongoDB Documentation. 
+MongoDB. (n.d.). CRUD operations: PyMongo driver. MongoDB Documentation.   
 [https://www.mongodb.com/docs/languages/python/pymongo-driver/current/crud/]
 
-MongoDB. (n.d.). Designing your schema. MongoDB Documentation. 
+MongoDB. (n.d.). Designing your schema. MongoDB Documentation.   
 [https://www.mongodb.com/docs/manual/data-modeling/schema-design-process/]
 
-Python Software Foundation. (n.d.). 6. Modules. Python documentation. 
+Python Software Foundation. (n.d.). 6. Modules. Python documentation.   
 [https://docs.python.org/3/tutorial/modules.html]
 
-Plotly. (n.d.). Part 2: Adding interactivity. Dash documentation. 
+Plotly. (n.d.). Part 2: Adding interactivity. Dash documentation.   
 [https://dash.plotly.com/basic-callbacks]
 
-U.S. Bureau of Labor Statistics. (n.d.). Computer and information research scientists. Occupational Outlook Handbook. 
+U.S. Bureau of Labor Statistics. (n.d.). Computer and information research scientists. Occupational Outlook Handbook.   
 [https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm]
 
